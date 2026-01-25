@@ -12,6 +12,8 @@ import Auth from './pages/Auth'
 import Pnf from './pages/Pnf'
 import Preloader from './components/Preloader'
 import { useState } from 'react'
+import PayementSuccess from './users/pages/PayementSuccess'
+import PaymentError from './users/pages/PaymentError'
 
 function App() {
 
@@ -32,6 +34,8 @@ function App() {
 
         <Route path='/user/profile' element={<Profile/>}/>
         <Route path='/books/:id/view' element={<View/>}/>
+        <Route path='/user/payment-success' element={<PayementSuccess/>}/>
+        <Route path='/user/payment-error' element={<PaymentError/>}/>
 
         <Route path='/admin/home' element={<AdminHome/>}/>
         <Route path='/admin/profile' element={<AdminProfile/>}/>
